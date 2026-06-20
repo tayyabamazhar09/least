@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Least Clothing Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Least home">
+        <span class="brand-mark">L</span>
+        <span>Least</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#new">New In</a>
+        <a href="#stitched">Stitched</a>
+        <a href="#unstitched">Unstitched</a>
+        <a href="#collections">Collections</a>
+      </nav>
+      <button class="cart-button" type="button" aria-label="Open cart">
+        <span class="cart-icon" aria-hidden="true"></span>
+        <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Summer edit 2026</p>
+          <h1 id="heroTitle">Least</h1>
+          <p class="hero-text">Soft silhouettes, expressive colors, and everyday pieces in stitched and unstitched designs.</p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#shop">Shop collection</a>
+            <a class="secondary-link" href="#collections">View lookbook</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="runway-card hero-card-one">
+            <div class="hanger"></div>
+            <div class="dress art-sage"></div>
+          </div>
+          <div class="runway-card hero-card-two">
+            <div class="hanger"></div>
+            <div class="suit art-rose"></div>
+          </div>
+          <div class="runway-card hero-card-three">
+            <div class="hanger"></div>
+            <div class="fabric art-ink"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection-strip" id="collections" aria-label="Featured collections">
+        <article>
+          <span>01</span>
+          <h2>Pastel Lawn</h2>
+          <p>Light embroidered sets with airy dupattas.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Urban Stitched</h2>
+          <p>Ready-to-wear kurtas, co-ords, and day dresses.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Raw Silk</h2>
+          <p>Unstitched three-piece suits with deep colorways.</p>
+        </article>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shopTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The wardrobe</p>
+            <h2 id="shopTitle">Clothes with color stories</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Product filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="stitched">Stitched</button>
+            <button class="filter" type="button" data-filter="unstitched">Unstitched</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+      <div class="cart-head">
+        <div>
+          <p class="eyebrow">Least bag</p>
+          <h2>Your picks</h2>
+        </div>
+        <button class="close-cart" type="button" aria-label="Close cart"></button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">PKR 0</strong>
+      </div>
+      <button class="checkout-button" type="button">Checkout</button>
+    </aside>
+    <div class="page-shade" hidden></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
